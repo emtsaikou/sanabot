@@ -1,0 +1,12 @@
+{
+  "listen_host": "127.0.0.1",
+  "listen_port": 8089,
+  "ws_path": "/onebot/v11/ws",
+  "upstream": "ws://127.0.0.1:13999/onebot/v11/ws",
+  "trigger": "导",
+  "pass_prefixes": ["/", "／"],
+  "rewrite": true,
+  "group_ids": [],
+  "log_dropped": true,
+  "log_level": "INFO"
+}

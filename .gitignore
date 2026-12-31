@@ -1,0 +1,32 @@
+# 本机配置与密钥
+config.json
+maibot_proxy.json
+lx_secret.json
+.secrets/
+
+# 运行数据
+state.json
+whitelist.json
+admins.json
+chuni_server_bind.json
+bot_stats.json
+group_usage.json
+pjsk_stats.json
+*.db
+*.db-shm
+*.db-wal
+*.corrupt-*
+*.tmp
+*.part
+cache/
+exports/
+
+# 测试产物
+tools/test-*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ruff_cache/

@@ -1,0 +1,54 @@
+{
+  "host": "127.0.0.1",
+  "port": 18080,
+  "ws_path": "/onebot/v11/ws",
+  "access_token": "",
+  "state_file": "tools/test-state.json",
+  "command_requires_admin": true,
+  "plate_requires_admin": true,
+  "super_admins": [
+    100000001
+  ],
+  "admins_file": "tools/test-admins.json",
+  "owners": [
+    100000001
+  ],
+  "protected_admins": [
+    100000001
+  ],
+  "check_bot_permission": true,
+  "max_group_name_len": 30,
+  "separator": " ",
+  "bot_name": "sana",
+  "leave_cancel_scope": "sender",
+  "whitelist_file": "tools/test-whitelist.json",
+  "whitelist_scan_interval": 1,
+  "whitelist_kick_notice": "本群不在白名单中，请联系bot主添加",
+  "whitelist_apply_action": "send_group_request",
+  "whitelist_apply_params": {
+    "message": "bot",
+    "answer": "bot"
+  },
+  "rename_cooldown": 0,
+  "sched_db_file": "tools/test-sched.db",
+  "sched_default_capacity": 5,
+  "reply": true,
+  "log_level": "INFO",
+  "sched_export_dir": "tools/test-exports",
+  "sched_export_keep_hours": 1,
+  "chuni_b50_cooldown": 0,
+  "stats_file": "tools/test-stats.json",
+  "status_avatar": false,
+  "usage_file": "tools/test-usage.json",
+  "chuni_server_bind_file": "tools/test-chuni-server.json",
+  "remote_leave_interval": 0,
+  "pjsk_stats_file": "tools/test-pjsk-stats.json",
+  "pjsk_stats_default_groups": [],
+  "contact_group": "100000099",
+  "help_extra_nodes": [
+    {
+      "name": "另一个 bot",
+      "text": "同号另一个 bot 的使用帮助"
+    }
+  ]
+}

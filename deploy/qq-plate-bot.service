@@ -1,0 +1,18 @@
+[Unit]
+Description=sanabot (OneBot v11 reverse WebSocket)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=platebot
+WorkingDirectory=/opt/qq-plate-bot
+Environment=TZ=Asia/Shanghai
+ExecStart=/opt/qq-plate-bot/.venv/bin/python /opt/qq-plate-bot/main.py -c /opt/qq-plate-bot/config.json
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,17 @@
+{
+  "host": "127.0.0.1",
+  "port": 8080,
+  "ws_path": "/onebot/v11/ws",
+  "access_token": "",
+  "owners": [],
+  "protected_admins": [],
+  "bot_name": "sana",
+  "contact_group": "",
+  "separator": " ",
+  "status_since": "",
+  "whitelist_scan_interval": 120,
+  "whitelist_kick_notice": "本群不在白名单中，请联系bot主添加",
+  "chuni_b50": true,
+  "rin_enabled": true,
+  "log_level": "INFO"
+}
