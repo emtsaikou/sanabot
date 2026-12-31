@@ -2,7 +2,7 @@
 
 QQ 群机器人：プロセカ冲榜排表、队长次数计算、车牌改群名、CHUNITHM B50 查分、群白名单与退群管理。
 
-> 本文写功能、指令、配置和部署。版本改动见 `CHANGELOG.md`。
+> 第一次部署看 **[部署指南](docs/部署指南.md)**，从零一步步来。本文写功能、指令和配置，版本改动见 [`CHANGELOG.md`](CHANGELOG.md)。
 
 - 协议：**OneBot v11 反向 WebSocket**（本程序是 WS 服务端，由 NapCat / LLOneBot / go-cqhttp 反向连上来）
 - 依赖：Python 3.10+（在 3.12 上测试）、aiohttp、Pillow（出图用；字体随 `fonts/` 自带，授权见 `fonts/LICENSE-OFL.txt`）
@@ -676,6 +676,8 @@ python tools/test_proxy.py           # 本地端到端自测（假上游 + 假 L
 最彻底的解法仍是让 MaiBot 的主人把命令触发词改掉。
 
 ## 部署（systemd）
+
+下面是给熟悉 Linux 的人看的简版，详细步骤和排错见 [部署指南](docs/部署指南.md)。
 
 `deploy/` 里有两个服务单元示例，默认路径 `/opt/qq-plate-bot`、运行用户 `platebot`。
 
